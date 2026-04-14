@@ -1,0 +1,2867 @@
+{
+  "results": [
+    {
+      "pageName": "Homepage",
+      "url": "https://www.mgmotor.co.in/",
+      "status": 200,
+      "time": 268,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "history",
+      "url": "https://www.mgmotor.co.in/brand/history",
+      "status": 200,
+      "time": 221,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "innovation",
+      "url": "https://www.mgmotor.co.in/brand/innovation",
+      "status": 301,
+      "time": 237,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "about-mg-motor",
+      "url": "https://www.mgmotor.co.in/brand/about-mg-motor",
+      "status": 301,
+      "time": 236,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "culture-at-mg",
+      "url": "https://www.mgmotor.co.in/brand/culture-at-mg",
+      "status": 301,
+      "time": 240,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "pillars",
+      "url": "https://www.mgmotor.co.in/brand/pillars",
+      "status": 301,
+      "time": 230,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mg-developer-program-grant-6",
+      "url": "https://www.mgmotor.co.in/world-of-mg/events/mg-developer-program-grant-6",
+      "status": 200,
+      "time": 256,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "alokagrawal",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/alokagrawal",
+      "status": 200,
+      "time": 248,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "upasana-sharma",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/upasana-sharma",
+      "status": 200,
+      "time": 255,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mohan-raju",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/mohan-raju",
+      "status": 200,
+      "time": 247,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "bk-panigrahi",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/bk-panigrahi",
+      "status": 200,
+      "time": 63,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "sandeepbangia",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/sandeepbangia",
+      "status": 301,
+      "time": 66,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mr-alekhya-datta",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/mr-alekhya-datta",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "anurag-mehrotra",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/anurag-mehrotra",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "akhil-jayaprakash",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/akhil-jayaprakash",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "pradeep-aggarwal",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/pradeep-aggarwal",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "gaurav-dolwani",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/gaurav-dolwani",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "charu-kaushal",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/charu-kaushal",
+      "status": 200,
+      "time": 105,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "arun-singh-khushwah",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/arun-singh-khushwah",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "lalitha-nataraj",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/lalitha-nataraj",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "sandeep-bangia",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/sandeep-bangia",
+      "status": 200,
+      "time": 142,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "dr-praveen-desai",
+      "url": "https://www.mgmotor.co.in/world-of-mg/jury-member/dr-praveen-desai",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "partnership",
+      "url": "https://www.mgmotor.co.in/dealership/partnership",
+      "status": 200,
+      "time": 62,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "careers",
+      "url": "https://www.mgmotor.co.in/careers",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "media-center",
+      "url": "https://www.mgmotor.co.in/media-center",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "newsroom",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-partners-with-cisco-and-unlimit-for-connected-mobility",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-partners-with-cisco-and-unlimit-for-connected-mobility",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-records-31percent-women-workforce",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-records-31percent-women-workforce",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "haryana-govt-partners-with-trax-and-mg-motor-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/haryana-govt-partners-with-trax-and-mg-motor-india",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-showcase-brand-legacy",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-showcase-brand-legacy",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-invites-innovators-to-shape-future-of-automobiles",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-invites-innovators-to-shape-future-of-automobiles",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-to-launch-global-electric-vehicle-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-to-launch-global-electric-vehicle-in-india",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-starts-multi-city-vehicle-showcase",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-starts-multi-city-vehicle-showcase",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-forays-in-to-punjab-with-strong-footprint",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-forays-in-to-punjab-with-strong-footprint",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-announces-strategic-tie-up-with-myles",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-announces-strategic-tie-up-with-myles",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-first-suv-to-be-christened-mg-hector",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-first-suv-to-be-christened-mg-hector",
+      "status": 200,
+      "time": 92,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-brings-adobe-for-digital-transformation-mandate",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-brings-adobe-for-digital-transformation-mandate",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-partners-with-5-leading-private-banks-to-offer-financing-solutions",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-partners-with-5-leading-private-banks-to-offer-financing-solutions",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-signs-mou-with-state-bank-of-india-for-its-e-dfs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-signs-mou-with-state-bank-of-india-for-its-e-dfs",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "stories-of-mg",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/stories-of-mg",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-changemakers",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-changemakers",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "road-to-mg-live",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/road-to-mg-live",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "recreate-the-magic",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/recreate-the-magic",
+      "status": 200,
+      "time": 409,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "made-in-abingdon",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/made-in-abingdon",
+      "status": 200,
+      "time": 382,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-announces-formation-of-customer-experience-and-marketing-function",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-announces-formation-of-customer-experience-and-marketing-function",
+      "status": 200,
+      "time": 234,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-mg-office-in-gurugram",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-mg-office-in-gurugram",
+      "status": 200,
+      "time": 152,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-adopt-30-learning-centers",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-adopt-30-learning-centers",
+      "status": 200,
+      "time": 157,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-announces-benedict-cumberbatch-as-its-brand-ambassador",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-announces-benedict-cumberbatch-as-its-brand-ambassador",
+      "status": 200,
+      "time": 138,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-showcases-futuristic-car-technology",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-showcases-futuristic-car-technology",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgezs-pure-electric-suv-unveiled-globally-ahead-of-india-launch",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mgezs-pure-electric-suv-unveiled-globally-ahead-of-india-launch",
+      "status": 200,
+      "time": 68,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "hector-production-from-gujrat",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/hector-production-from-gujrat",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-releases-brand-anthem",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-releases-brand-anthem",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-unveils-hector-india-first-internet-car",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-unveils-hector-india-first-internet-car",
+      "status": 200,
+      "time": 93,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-hector-prebooking",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-hector-prebooking",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-flagship-store-launch",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-flagship-store-launch",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgezs-pure-ev-suv-to-be-made-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mgezs-pure-ev-suv-to-be-made-in-india",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-hector-price-launch",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-hector-price-launch",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-partners-with-fortum-to-set-up-fast-charging-ev-stations",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-partners-with-fortum-to-set-up-fast-charging-ev-stations",
+      "status": 200,
+      "time": 93,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-focus-on-community-building",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-focus-on-community-building",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-becomes-official-global-car-partner-liverpool-football-club",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-becomes-official-global-car-partner-liverpool-football-club",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector-sold-out-for-2019-bookings-closed-temporarily",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-hector-sold-out-for-2019-bookings-closed-temporarily",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-retails-1508-hector-units-in-first-month",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-retails-1508-hector-units-in-first-month",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-extends-focus-on-girl-child-education",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-extends-focus-on-girl-child-education",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-partners-with-delta-electronics",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-partners-with-delta-electronics",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-further-augments-its-wwf-programme",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-further-augments-its-wwf-programme",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-retails-2018-hector-units-in-august",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-retails-2018-hector-units-in-august",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-introduces-bridge-internship-programme",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-introduces-bridge-internship-programme",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-changemakers-second-chapter-release",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-changemakers-second-chapter-release",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-changemakers-season2",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-changemakers-season2",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-developer-program-grant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-developer-program-grant",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector-booking-reopen-sep",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-hector-booking-reopen-sep",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-retails-2608-hector-units-in-september",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-retails-2608-hector-units-in-september",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-drive-her-back-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-drive-her-back-program",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-second-flagship-experience-store",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-second-flagship-experience-store",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-partners-with-echargebays",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-partners-with-echargebays",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector-first-ota-software-update",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-hector-first-ota-software-update",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-benedict-to-endorse-mg-zs-ev",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-benedict-to-endorse-mg-zs-ev",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-delivers-a-record-700-units-of-hector-on-dhanteras",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-delivers-a-record-700-units-of-hector-on-dhanteras",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indias-first-digital-car-less-showroom",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indias-first-digital-car-less-showroom",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-benedict-changewhatyoucan-ev-revolution",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-benedict-changewhatyoucan-ev-revolution",
+      "status": 200,
+      "time": 65,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-fortum-first-public-50kw-dc-fast-charging-station-in-gurugram",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-fortum-first-public-50kw-dc-fast-charging-station-in-gurugram",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-partners-with-exicom-for-second-life-use-of-zs-ev-batteries",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-partners-with-exicom-for-second-life-use-of-zs-ev-batteries",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-partners-with-umicore-for-recycling-end-of-life-zs-ev-batteries",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-partners-with-umicore-for-recycling-end-of-life-zs-ev-batteries",
+      "status": 200,
+      "time": 68,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "union-minister-drives-first-pure-electric-suv",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/union-minister-drives-first-pure-electric-suv",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-zs-ev-bookings-commence-in-5-cities",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-zs-ev-bookings-commence-in-5-cities",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-zs-ev-five-star-success-in-euro-ncap-test",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-zs-ev-five-star-success-in-euro-ncap-test",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-to-showcase-future-mobility-at-auto-expo-2020",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-to-showcase-future-mobility-at-auto-expo-2020",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-registers-2409-zs-ev-bookings-in-27days-in-5-cities",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-registers-2409-zs-ev-bookings-in-27days-in-5-cities",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-zs-ev-first-pure-electric-at-19-88lakh",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-zs-ev-first-pure-electric-at-19-88lakh",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-india-delivers-the-first-zsev-to-eesl",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-india-delivers-the-first-zsev-to-eesl",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-india-inducts-young-women-professionals-under-genesis",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-india-inducts-young-women-professionals-under-genesis",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-unveils-future-of-mobility-marvel-x",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-unveils-future-of-mobility-marvel-x",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-strengthens-hector-brand-with-6-and-7-seater-family",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-strengthens-hector-brand-with-6-and-7-seater-family",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-unveils-luxury-cars-gloster-mpv-g10",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-unveils-luxury-cars-gloster-mpv-g10",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-continue-as-title-sponsor-vadodara-international-marathon",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-continue-as-title-sponsor-vadodara-international-marathon",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector-india-first-internet-car-crosses-50000-bookings",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-hector-india-first-internet-car-crosses-50000-bookings",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-strengthens-retail-presence-inaugurates-guwahati",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-strengthens-retail-presence-inaugurates-guwahati",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-expands-presence-in-tamil-nadu",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-expands-presence-in-tamil-nadu",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-reinforces-british-connect-with-liverpool-legend",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-reinforces-british-connect-with-liverpool-legend",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-gives-colour-new-meaning-this-holi",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-gives-colour-new-meaning-this-holi",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-supports-patan-girls-with-community-development-initiative",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-supports-patan-girls-with-community-development-initiative",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-shortlists-driftly-electric-for-enabling-ev-start-up-ecosystem",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-shortlists-driftly-electric-for-enabling-ev-start-up-ecosystem",
+      "status": 200,
+      "time": 216,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indiai-introduces-disinfect-and-deliver-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indiai-introduces-disinfect-and-deliver-program",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-announces-donation-of-rs-2-crore-towards-medical-aid",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-announces-donation-of-rs-2-crore-towards-medical-aid",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-announces-affordable-ventilator-challenge",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-announces-affordable-ventilator-challenge",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-explores-industry-leading-cabin-sterilisation-technology",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-explores-industry-leading-cabin-sterilisation-technology",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-song-of-solidarity-to-bring-community-together",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-song-of-solidarity-to-bring-community-together",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-provide-100-hectors-for-safe-travel-to-frontline-warriors",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-provide-100-hectors-for-safe-travel-to-frontline-warriors",
+      "status": 200,
+      "time": 93,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-joins-hands-with-max-ventilator",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-joins-hands-with-max-ventilator",
+      "status": 200,
+      "time": 103,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-selects-voxomos-conversational-ai-platform",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-selects-voxomos-conversational-ai-platform",
+      "status": 200,
+      "time": 111,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-plans-to-sanitise-4000-police-vehicles-at-its-service-stations-across-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-plans-to-sanitise-4000-police-vehicles-at-its-service-stations-across-india",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-train-200-students-under-mg-nurture-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-train-200-students-under-mg-nurture-program",
+      "status": 200,
+      "time": 98,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-new-contact-free-technology-suite-shield-plus",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-new-contact-free-technology-suite-shield-plus",
+      "status": 200,
+      "time": 105,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-joins-hands-with-tata-power",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-joins-hands-with-tata-power",
+      "status": 200,
+      "time": 96,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-commences-production-hector-plus-halol-unit",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-commences-production-hector-plus-halol-unit",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-signs-up-6-more-start-ups",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-signs-up-6-more-start-ups",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-sanitise-cars-of-its-customers-parents-at-home",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-sanitise-cars-of-its-customers-parents-at-home",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "hector-plus-indias-first-6-seater-internet-suv-with-panoramic-sunroof",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/hector-plus-indias-first-6-seater-internet-suv-with-panoramic-sunroof",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-and-iimpact-drive-girl-child-education-with-e-learning-centers",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-and-iimpact-drive-girl-child-education-with-e-learning-centers",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "safety-fast-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/safety-fast-india",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-partners-with-zoomcar-for-vehicle-subscriptions",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-partners-with-zoomcar-for-vehicle-subscriptions",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-launches-pre-loved-cars-unit-mg-reassure-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-launches-pre-loved-cars-unit-mg-reassure-in-india",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-unveils-gloster-indias-first-autonomous-premium-suv",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-unveils-gloster-indias-first-autonomous-premium-suv",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-introduces-indias-first-personalized-car-ownership-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-introduces-indias-first-personalized-car-ownership-program",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "indias-first-autonomous-level-one-premium-suv-mg-gloster-launched",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/indias-first-autonomous-level-one-premium-suv-mg-gloster-launched",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-developer-program-grant-phase-2",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-developer-program-grant-phase-2",
+      "status": 200,
+      "time": 165,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-launches-2nd-edition-of-drive-her-back-returnee-ship-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-launches-2nd-edition-of-drive-her-back-returnee-ship-program",
+      "status": 200,
+      "time": 67,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-baroda-citizens-council-launch-prerna-one-year-skill-development-program",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-baroda-citizens-council-launch-prerna-one-year-skill-development-program",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-tata-power-inaugurate-first-superfast-ev-charging-station-in-nagpur",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-tata-power-inaugurate-first-superfast-ev-charging-station-in-nagpur",
+      "status": 200,
+      "time": 97,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-introduces-its-mobile-showroom-mg-experience-on-wheels-in-mathura",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-introduces-its-mobile-showroom-mg-experience-on-wheels-in-mathura",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-extends-global-tech-expertise-to-students-through-the-launch-of-dakshata-in-partnership-with-asdc-and-autobot-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-extends-global-tech-expertise-to-students-through-the-launch-of-dakshata-in-partnership-with-asdc-and-autobot-india",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-inaugurates-agras-first-superfast-sixty-kw-ev-charging-station-at-mg-showroom",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-inaugurates-agras-first-superfast-sixty-kw-ev-charging-station-at-mg-showroom",
+      "status": 200,
+      "time": 96,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-and-iimpact-inaugurate-fifteenth-digital-learning-center-for-girl-children",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-and-iimpact-inaugurate-fifteenth-digital-learning-center-for-girl-children",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-ties-up-with-tes-amm-india-for-responsible-recycling-of-ev-batteries",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-ties-up-with-tes-amm-india-for-responsible-recycling-of-ev-batteries",
+      "status": 200,
+      "time": 95,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-tata-power-inaugurate-first-superfast-ev-charging-station-in-nagpur-the-capital-city-of-uttar-pradesh",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-tata-power-inaugurate-first-superfast-ev-charging-station-in-nagpur-the-capital-city-of-uttar-pradesh",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-launches-all-new-hector",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-launches-all-new-hector",
+      "status": 200,
+      "time": 107,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-new-zs-ev-2021-with-a-419-km-certified-range",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-new-zs-ev-2021-with-a-419-km-certified-range",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-tata-power-deploy-the-first-50-kw-superfast-ev-charging-station-at-calicut",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-tata-power-deploy-the-first-50-kw-superfast-ev-charging-station-at-calicut",
+      "status": 200,
+      "time": 68,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector-2021-gets-an-all-new-8-speed-cvt-automatic-transmission-option",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-hector-2021-gets-an-all-new-8-speed-cvt-automatic-transmission-option",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-marks-another-first-an-all-women-crew",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-marks-another-first-an-all-women-crew",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-mg-nagpur-dealership-donate-five-hector-ambulances",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-mg-nagpur-dealership-donate-five-hector-ambulances",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "on-womens-day-all-women-delegation-proves-efficacy-of-evs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/on-womens-day-all-women-delegation-proves-efficacy-of-evs",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-tata-power-bring-ev-charging-station-to-the-city-of-puducherry",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-tata-power-bring-ev-charging-station-to-the-city-of-puducherry",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-extends-its-relationship-with-iit-delhi",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-extends-its-relationship-with-iit-delhi",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-tata-power-bring-ev-charging-station-to-the-city-of-ludhiana",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-tata-power-bring-ev-charging-station-to-the-city-of-ludhiana",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "indian-music-artistes-create-nine-renditions-of-the-popular-mg-anthem",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/indian-music-artistes-create-nine-renditions-of-the-popular-mg-anthem",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-announces-free-covid-vaccination-for-its-employees-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-announces-free-covid-vaccination-for-its-employees-in-india",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-further-extends-support-to-eight-start-ups",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-further-extends-support-to-eight-start-ups",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-further-strengthens-its-association-with-save-the-children-under-the-back-to-learn-initiative",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-further-strengthens-its-association-with-save-the-children-under-the-back-to-learn-initiative",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-records-its-highest-ever-sales-in-march-2021",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-records-its-highest-ever-sales-in-march-2021",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-trax-honored-with-siam-csr-2020-award-for-road-safety-project",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-trax-honored-with-siam-csr-2020-award-for-road-safety-project",
+      "status": 200,
+      "time": 95,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-joins-hands-with-devnandan-gases-to-increase-medical-oxygen-production",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-joins-hands-with-devnandan-gases-to-increase-medical-oxygen-production",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-expands-its-presence-in-haryana-inaugurates-dealership",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-expands-its-presence-in-haryana-inaugurates-dealership",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-focuses-on-community-service-to-break-the-chain-and-give-relief-to-suppliers-diverts-industrial-oxygen",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-focuses-on-community-service-to-break-the-chain-and-give-relief-to-suppliers-diverts-industrial-oxygen",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-car-owners-in-pune-raise-funds-to-support-covid-19-affected",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-car-owners-in-pune-raise-funds-to-support-covid-19-affected",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-devnandan-gases-increase-production-of-medical-oxygen",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-devnandan-gases-increase-production-of-medical-oxygen",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-introduces-mg-healthline-a-24x7-medical-consultation-facility",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-introduces-mg-healthline-a-24x7-medical-consultation-facility",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-attero-tie-up-for-responsible-recycling-of-ev-batteries-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-attero-tie-up-for-responsible-recycling-of-ev-batteries-in-india",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg6-xpower-unveiled-a-modern-interpretation-of-the-brands-100-year-racing-dna",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg6-xpower-unveiled-a-modern-interpretation-of-the-brands-100-year-racing-dna",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "namma-boy-sells-6-zs-evs-in-a-month-during-training",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/namma-boy-sells-6-zs-evs-in-a-month-during-training",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-donates-hector-plus-covid-19-mobile-testing-unit-to-support-testing",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-donates-hector-plus-covid-19-mobile-testing-unit-to-support-testing",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-donates-hector-ambulance-to-jeevan-jyothi-trust-in-bengaluru",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-donates-hector-ambulance-to-jeevan-jyothi-trust-in-bengaluru",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-provides-doorstep-contactless-car-services",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-provides-doorstep-contactless-car-services",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-fortum-set-up-a-50-kw-superfast-ev-charging-station-in-pune",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-fortum-set-up-a-50-kw-superfast-ev-charging-station-in-pune",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgs-new-suv-mg-one-furthers-brands-design-and-tech-prowess",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mgs-new-suv-mg-one-furthers-brands-design-and-tech-prowess",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-one-premium-mid-size-suv-fully-revealed",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-one-premium-mid-size-suv-fully-revealed",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-jio-collaborate-to-bring-cutting-edge",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-jio-collaborate-to-bring-cutting-edge",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "special-service-activity-mg-hector-bs6-dct-vehicles",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/special-service-activity-mg-hector-bs6-dct-vehicles",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-bets-big-on-the-future-of-mobility",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-bets-big-on-the-future-of-mobility",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-introduces-astor-suv-with-indias-first-personal-ai-assistant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-introduces-astor-suv-with-indias-first-personal-ai-assistant",
+      "status": 200,
+      "time": 64,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-reveals-para-athlete-and-arjuna-awardee-deepa-malik-as-the-voice-of-the-personal-ai-assistant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-reveals-para-athlete-and-arjuna-awardee-deepa-malik-as-the-voice-of-the-personal-ai-assistant",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-unveils-astor-with-personal-ai-assistant-and-autonomous-level-2-technology",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-unveils-astor-with-personal-ai-assistant-and-autonomous-level-2-technology",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-becomes-the-first-automotive-company-in-india-to-bring-an-industry-first-services-under-car-as-a-platform",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-becomes-the-first-automotive-company-in-india-to-bring-an-industry-first-services-under-car-as-a-platform",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-astor-sold-out-for-2021",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-astor-sold-out-for-2021",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-becomes-1st-passenger-car-company-to-adopt-wind-solar-hybrid-energy",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-becomes-1st-passenger-car-company-to-adopt-wind-solar-hybrid-energy",
+      "status": 200,
+      "time": 96,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-expand-its-footprint-to-other-south-asian-countries",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-expand-its-footprint-to-other-south-asian-countries",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-presents-a-personalized-hector-to-tokyo-paralympics-winner-bhavina-patel",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-presents-a-personalized-hector-to-tokyo-paralympics-winner-bhavina-patel",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-becomes-the-1st-carmaker-in-india-to-launch-nfts",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-becomes-the-1st-carmaker-in-india-to-launch-nfts",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-leads-the-way-in-ev-battery-recycling-making-electric-mobility-greener",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-leads-the-way-in-ev-battery-recycling-making-electric-mobility-greener",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-acma-forge-an-alliance-to-promote-skill-development-in-the-ev-component-industry",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-acma-forge-an-alliance-to-promote-skill-development-in-the-ev-component-industry",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-announces-the-third-season-of-its-developer-program-and-grant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-announces-the-third-season-of-its-developer-program-and-grant",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "note-for-mg-astor-customers",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/note-for-mg-astor-customers",
+      "status": 200,
+      "time": 62,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-an-industry-first-futuristic-car-exploration-platform",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-an-industry-first-futuristic-car-exploration-platform",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-ppg-asian-paints-launch-a-technology-that-can-enable-co2-reduction",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-ppg-asian-paints-launch-a-technology-that-can-enable-co2-reduction",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-strengthens-its-commitment-to-electric-mobility-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-strengthens-its-commitment-to-electric-mobility-in-india",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-partners-with-vadodara-marathon-to-mentor-medical-students",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-partners-with-vadodara-marathon-to-mentor-medical-students",
+      "status": 200,
+      "time": 67,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-mg-e-pay",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-mg-e-pay",
+      "status": 200,
+      "time": 68,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-registers-a-growth-of-over-69percentage-in-q1-2022-over-q4-2021",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-registers-a-growth-of-over-69percentage-in-q1-2022-over-q4-2021",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-presents-hector-to-ld-college-of-engineering",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-presents-hector-to-ld-college-of-engineering",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-fosters-young-talent-partners-with-professional-golfer-tvesa-malik",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-fosters-young-talent-partners-with-professional-golfer-tvesa-malik",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "motor-india-partners-with-code-effort-and-attaware-to-launch-sustainable-merchandise",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/motor-india-partners-with-code-effort-and-attaware-to-launch-sustainable-merchandise",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-and-bharat-petroleum-partner-to-strengthen-ev-charging-ecosystem",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-and-bharat-petroleum-partner-to-strengthen-ev-charging-ecosystem",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-expresses-gratitude-towards-its-employees",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-expresses-gratitude-towards-its-employees",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-announces-winners-of-its-developer-program-and-grant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-announces-winners-of-its-developer-program-and-grant",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jio-bp-mg-motor-and-castrol-sign-partnership-to-boost-electric-mobility-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jio-bp-mg-motor-and-castrol-sign-partnership-to-boost-electric-mobility-in-india",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-mgverse-a-future-ready-metaverse-platform",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-mgverse-a-future-ready-metaverse-platform",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-and-siemens-collaborate-to-develop-innovative-digital-solutions",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-and-siemens-collaborate-to-develop-innovative-digital-solutions",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-unveils-indias-largest-14-inches-hd-portrait-infotainment-system-in-the-soon-to-be-launched-next-gen-hector",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-unveils-indias-largest-14-inches-hd-portrait-infotainment-system-in-the-soon-to-be-launched-next-gen-hector",
+      "status": 200,
+      "time": 63,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-mg-changemakers-season-4",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-mg-changemakers-season-4",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-offers-a-glimpse-of-the-bold-and-powerful-next-gen-hector-showcases-argyle-inspired-diamond-mesh-grille",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-offers-a-glimpse-of-the-bold-and-powerful-next-gen-hector-showcases-argyle-inspired-diamond-mesh-grille",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-gears-up-for-taal-season-2-launches-national-talent-hunt-for-indie-music-artists",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-gears-up-for-taal-season-2-launches-national-talent-hunt-for-indie-music-artists",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-introduces-the-advanced-gloster-at-inr-31,99,000-lakhs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-introduces-the-advanced-gloster-at-inr-31,99,000-lakhs",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-revealed-the-next-gen-hectors-interior-design-concept-a-symphony-of-luxury",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-revealed-the-next-gen-hectors-interior-design-concept-a-symphony-of-luxury",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-elevates-the-all-new-zs-ev-experience-introduces-new-interior-colours-in-exclusive-variant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-elevates-the-all-new-zs-ev-experience-introduces-new-interior-colours-in-exclusive-variant",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-developer-program-and-grant-season-4-to-focus-on-impactful-ev-solutions-for-industry-and-users",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-developer-program-and-grant-season-4-to-focus-on-impactful-ev-solutions-for-industry-and-users",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-indias-statement-for-mca-notice",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-indias-statement-for-mca-notice",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-unveils-next-gen-hector-with-autonomous-level-2-adas-technology",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-unveils-next-gen-hector-with-autonomous-level-2-adas-technology",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgverse-goes-live-with-auto-expo-2023-digital-twin",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mgverse-goes-live-with-auto-expo-2023-digital-twin",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-upskill-over-25000-students-in-four-years-under-mg-nurture",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-upskill-over-25000-students-in-four-years-under-mg-nurture",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "driveahead-a-vision-of-an-innovative-sustainability-led-future-unveiled-by-mg-motor-india-at-auto-expo-2023",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/driveahead-a-vision-of-an-innovative-sustainability-led-future-unveiled-by-mg-motor-india-at-auto-expo-2023",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-announces-the-price-of-next-gen-hector-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-announces-the-price-of-next-gen-hector-in-india",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-showcases-its-hydrogen-fuel-cell-technology-in-india-at-auto-expo-2023",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-showcases-its-hydrogen-fuel-cell-technology-in-india-at-auto-expo-2023",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-christens-its-soon-to-be-launched-smart-ev-as-comet",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-christens-its-soon-to-be-launched-smart-ev-as-comet",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "urban-mobility-happiness-survey-reveals-71percent-of-indian-car-owners-travel-solo-or-with-one-co-passenger",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/urban-mobility-happiness-survey-reveals-71percent-of-indian-car-owners-travel-solo-or-with-one-co-passenger",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-teams-up-with-gamer-mortal-for-their-upcoming-smart-comet-ev",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-teams-up-with-gamer-mortal-for-their-upcoming-smart-comet-ev",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-ushers-in-a-new-era-for-urban-mobility-with-mg-comet-ev-the-smart-electric-vehicle",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-ushers-in-a-new-era-for-urban-mobility-with-mg-comet-ev-the-smart-electric-vehicle",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-comet-ev-the-smart-electric-vehicle-in-three-variants-pace-play-and-plush",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-comet-ev-the-smart-electric-vehicle-in-three-variants-pace-play-and-plush",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-response-mg-hector-thermal-incident-jammu",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-response-mg-hector-thermal-incident-jammu",
+      "status": 200,
+      "time": 102,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indias-response-mg-hector-plus-thermal-incident-lucknow",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indias-response-mg-hector-plus-thermal-incident-lucknow",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indias-response-mg-gloster-thermal-incident-goa",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indias-response-mg-gloster-thermal-incident-goa",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "saic-motor-and-jsw-group-announce-a-strategic-joint-venture-to-accelerate-growth-with-focus-on-green-mobility",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/saic-motor-and-jsw-group-announce-a-strategic-joint-venture-to-accelerate-growth-with-focus-on-green-mobility",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indias-response-isolated-thermal-incident-chennai",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indias-response-isolated-thermal-incident-chennai",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "saic-motor-and-jsw-group-finalise-automotive-jv-jsw-mg-motor-india-pvt-ltd-outline-business-roadmap-for-the-new-entity",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/saic-motor-and-jsw-group-finalise-automotive-jv-jsw-mg-motor-india-pvt-ltd-outline-business-roadmap-for-the-new-entity",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-participates-in-bharat-mobility-global-expo-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-participates-in-bharat-mobility-global-expo-2024",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "droom-releases-resale-value-report-2024-for-indias-compact-suv-segment",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/droom-releases-resale-value-report-2024-for-indias-compact-suv-segment",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "rohit-roy-accelerates-into-green-living-with-mg-comet-embracing-style-sustainability-and-smart-innovation",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/rohit-roy-accelerates-into-green-living-with-mg-comet-embracing-style-sustainability-and-smart-innovation",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-participates-in-vidarbha-automobile-dealers-association-auto-expo-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-participates-in-vidarbha-automobile-dealers-association-auto-expo-2024",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-developer-program-and-grant-launched-with-startup-india-and-manthan",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-developer-program-and-grant-launched-with-startup-india-and-manthan",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-reports-annual-sales-of-56902-units-in-fy-2023",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-reports-annual-sales-of-56902-units-in-fy-2023",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-stays-focused-on-upskilling-students-under-its-mg-nurture-initiative",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-stays-focused-on-upskilling-students-under-its-mg-nurture-initiative",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-drives-more-women-in-sports-supports-hockey-coach-pratima-barwa-from-jharkhand",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-drives-more-women-in-sports-supports-hockey-coach-pratima-barwa-from-jharkhand",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-showcases-its-ev-portfolio-at-the-vibrant-gujarat-global-summit-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-showcases-its-ev-portfolio-at-the-vibrant-gujarat-global-summit-2024",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-celebrates-100-years-with-wow-offerings",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-powers-indias-first-ever-off-grid-solar-ev-charging-station-with-batx-energies",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-powers-indias-first-ever-off-grid-solar-ev-charging-station-with-batx-energies",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-strengthens-its-ev-portfolio",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-strengthens-its-ev-portfolio",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-official-mobility-partner-for-startup-mahakumbh-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-official-mobility-partner-for-startup-mahakumbh-2024",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-introduces-new-hector-variants-shine-pro-and-select-pro",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-introduces-new-hector-variants-shine-pro-and-select-pro",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-reports-sales-of-4532-units-in-february-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-reports-sales-of-4532-units-in-february-2024",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-adani-totalenergies-e-mobility-sign-mou-to-strengthen-ev-ecosystem",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-adani-totalenergies-e-mobility-sign-mou-to-strengthen-ev-ecosystem",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-launches-the-hector-blackstorm",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-launches-the-hector-blackstorm",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-india-to-expand-nationwide-sales-and-service-network-in-tier-3-and-tier-4-cities",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-india-to-expand-nationwide-sales-and-service-network-in-tier-3-and-tier-4-cities",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-christens-indias-first-crossover-utility-vehicle-cuv-windsor",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-christens-indias-first-crossover-utility-vehicle-cuv-windsor",
+      "status": 200,
+      "time": 101,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-to-disrupt-the-car-industry",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-to-disrupt-the-car-industry",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-indias-1st-intelligent-cuv-starts-from-inr-1349800-ex-showroom",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-1st-intelligent-cuv-starts-from-inr-1349800-ex-showroom",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-indias-response-mg-hector-thermal-incident-jaipur",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-indias-response-mg-hector-thermal-incident-jaipur",
+      "status": 200,
+      "time": 64,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-indias-response-mg-windsor-ev-charging-offer-2024-updated-terms-and-conditions",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-indias-response-mg-windsor-ev-charging-offer-2024-updated-terms-and-conditions",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-pro-arriving-soon",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-pro-arriving-soon",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "indias-best-selling-ev-goes-pro",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/indias-best-selling-ev-goes-pro",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "festive-cheer-boosts-jsw-mg-motor-india-sales-20percent-yoy-growth-during-aug-oct-2025-period",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/festive-cheer-boosts-jsw-mg-motor-india-sales-20percent-yoy-growth-during-aug-oct-2025-period",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-presents-customised-hector-ambulance-to-spym",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-presents-customised-hector-ambulance-to-spym",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-records-sales-of-6,678-units-highest-ever-monthly-sales-in-2025-with-a-y-o-y-growth-of-46percent",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-records-sales-of-6,678-units-highest-ever-monthly-sales-in-2025-with-a-y-o-y-growth-of-46percent",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-motor-marks-6-glorious-years-in-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-motor-marks-6-glorious-years-in-india",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "indian-cricketer-shafali-verma-drives-home-the-mg-cyberster",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/indian-cricketer-shafali-verma-drives-home-the-mg-cyberster",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-sells-6578-units-in-august-2025-records-52percent-y-o-y-growth-over-august-2024",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-sells-6578-units-in-august-2025-records-52percent-y-o-y-growth-over-august-2024",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-pro-will-come-equipped-with-vehicle-to-load-and-vehicle-to-vehicle-feature",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-pro-will-come-equipped-with-vehicle-to-load-and-vehicle-to-vehicle-feature",
+      "status": 200,
+      "time": 96,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-kicks-off-ev-sahi-hai-awareness-campaign",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-kicks-off-ev-sahi-hai-awareness-campaign",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "windsor-pro-to-get-a-new-52-9-kwh-battery-pack",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/windsor-pro-to-get-a-new-52-9-kwh-battery-pack",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-indias-best-selling-ev-for-10-months-in-a-row-registers-highest-ever-sales-in-july-2025-with-4308-units",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-best-selling-ev-for-10-months-in-a-row-registers-highest-ever-sales-in-july-2025-with-4308-units",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-pro-secures-8,000-bookings-within-24-hours-of-launch",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-pro-secures-8,000-bookings-within-24-hours-of-launch",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-sells-6728-units-in-september-2025-records-34percent-y-o-y-growth-over-september-2024-with-its-highest-wholesale-in-cy2025",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-sells-6728-units-in-september-2025-records-34percent-y-o-y-growth-over-september-2024-with-its-highest-wholesale-in-cy2025",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-expands-footprint-in-kerala-with-new-dealership-in-muvattupuzha",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-expands-footprint-in-kerala-with-new-dealership-in-muvattupuzha",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-ushers-in-a-new-era-of-sports-cars-in-the-country",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-ushers-in-a-new-era-of-sports-cars-in-the-country",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-partners-with-real-estate-developers-to-expand-ev-charging-infrastructure",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-partners-with-real-estate-developers-to-expand-ev-charging-infrastructure",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-delivers-150-units-of-the-windsor-ev-pro-in-bangalore",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-delivers-150-units-of-the-windsor-ev-pro-in-bangalore",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "festive-cheer-boosts-jsw-mg-motor-india-sales-20-percent-yoy-growth-during-aug-oct-2025-period",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/festive-cheer-boosts-jsw-mg-motor-india-sales-20-percent-yoy-growth-during-aug-oct-2025-period",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-expands-its-network-in-vadodara",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-expands-its-network-in-vadodara",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-continues-its-relentless-aggression-in-the-ev-segment-launches-mg-windsor-exclusive-pro-variant",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-continues-its-relentless-aggression-in-the-ev-segment-launches-mg-windsor-exclusive-pro-variant",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-kolkata",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-kolkata",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-extends-full-gst-benefits-to-customers",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-extends-full-gst-benefits-to-customers",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-select-brings-new-era-of-luxury-in-kerala-inaugurates-its-experience-centre-in-kochi",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-select-brings-new-era-of-luxury-in-kerala-inaugurates-its-experience-centre-in-kochi",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-records-sales-of-6304-units-in-may-2025-with-yoy-growth-of-40-percent",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-records-sales-of-6304-units-in-may-2025-with-yoy-growth-of-40-percent",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-indias-best-selling-ev-inches-closer-to-30,000-sales-mark",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-best-selling-ev-inches-closer-to-30,000-sales-mark",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-unveils-the-celebrity-phase-of-the-ev-sahi-hai-campaign",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-unveils-the-celebrity-phase-of-the-ev-sahi-hai-campaign",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-launches-the-windsor-inspire-edition-honouring-shri-nitin-gadkaris-vision-for-a-sustainable-ev-future",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-launches-the-windsor-inspire-edition-honouring-shri-nitin-gadkaris-vision-for-a-sustainable-ev-future",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-covers-3757-kms-leh-to-kanyakumari-in-83-hours",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-covers-3757-kms-leh-to-kanyakumari-in-83-hours",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-celebrates-onam-with-asias-biggest-carkalam",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-celebrates-onam-with-asias-biggest-carkalam",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-sells-5829-units-in-june-2025-registers-21percent-yoy-growth",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-sells-5829-units-in-june-2025-registers-21percent-yoy-growth",
+      "status": 200,
+      "time": 63,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-crosses-100000-ev-sales-milestone",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-crosses-100000-ev-sales-milestone",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-partners-with-axis-bank-to-promote-evs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-partners-with-axis-bank-to-promote-evs",
+      "status": 200,
+      "time": 98,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-wins-two-prestigious-honours-at-the-fada-dealership-excellence-award-2025",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-wins-two-prestigious-honours-at-the-fada-dealership-excellence-award-2025",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-onboards-pickleball-champion-monica-menon-under-women-of-mg-initiative",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-onboards-pickleball-champion-monica-menon-under-women-of-mg-initiative",
+      "status": 200,
+      "time": 101,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-the-national-capital",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-the-national-capital",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-sells-50000-units-of-mg-windsor-in-under-400-days",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-sells-50000-units-of-mg-windsor-in-under-400-days",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-rises-to-second-in-luxury-ev-segment-driven-by-combined-success-of-mg-cyberster-and-mg-m9-mg-cyberster-becomes-highest-selling-sports-car-of-india",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-rises-to-second-in-luxury-ev-segment-driven-by-combined-success-of-mg-cyberster-and-mg-m9-mg-cyberster-becomes-highest-selling-sports-car-of-india",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-celebrates-its-sixth-anniversary-in-india-announces-special-one-time-limited-period-offer-on-mg-zs-ev",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-celebrates-its-sixth-anniversary-in-india-announces-special-one-time-limited-period-offer-on-mg-zs-ev",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-ahmedabad",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-ahmedabad",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-two-experience-centres-in-bengaluru",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-two-experience-centres-in-bengaluru",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-cyberster-indias-most-sought-after-sportscar-now-booking-with-4-5-month-delivery",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-cyberster-indias-most-sought-after-sportscar-now-booking-with-4-5-month-delivery",
+      "status": 200,
+      "time": 68,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-select-inaugurates-12-experience-centres-across-india-to-redefine-luxury-car-buying-experience",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-select-inaugurates-12-experience-centres-across-india-to-redefine-luxury-car-buying-experience",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-announces-gst-driven-price-across-its-ice-suvs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-announces-gst-driven-price-across-its-ice-suvs",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-pune",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-pune",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "kl-rahul-takes-delivery-of-the-luxury-mg-m9-the-presidential-limousine",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/kl-rahul-takes-delivery-of-the-luxury-mg-m9-the-presidential-limousine",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-announces-price-hike-of-upto-1-5-percent-starting-july",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-announces-price-hike-of-upto-1-5-percent-starting-july",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-m9-indias-presidential-limousine-launched-at-an-introductory-price-of-inr-69-90lakhs",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-m9-indias-presidential-limousine-launched-at-an-introductory-price-of-inr-69-90lakhs",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-chandigarh",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/new-era-of-automotive-luxury-mg-select-inaugurates-its-experience-centre-in-chandigarh",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-launches-the-cyberster-at-an-introductory-price-of-inr-72-49-lakh-for-pre-reserved-bookings",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-launches-the-cyberster-at-an-introductory-price-of-inr-72-49-lakh-for-pre-reserved-bookings",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "94percent-of-women-at-jsw-mg-motor-indias-battery-assembly-shop-are-from-gujarat",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/94percent-of-women-at-jsw-mg-motor-indias-battery-assembly-shop-are-from-gujarat",
+      "status": 200,
+      "time": 88,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-celebrates-diwali-with-human-connections-in-a-digital-age",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-celebrates-diwali-with-human-connections-in-a-digital-age",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-delivers-the-presidential-mg-m9-to-music-maestro-shankar-mahadevan",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-delivers-the-presidential-mg-m9-to-music-maestro-shankar-mahadevan",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-prioritizes-clean-cabin-air",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-prioritizes-clean-cabin-air",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-deploys-80percent-women-workforce-at-its-battery-assembly-shop",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-deploys-80percent-women-workforce-at-its-battery-assembly-shop",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-celebrates-durga-puja-2025-bringing-home-maa-durgas-divine-journey-with-windsor-pro-ev",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-celebrates-durga-puja-2025-bringing-home-maa-durgas-divine-journey-with-windsor-pro-ev",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-indias-no-1-selling-ev-of-2025",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/mg-windsor-indias-no-1-selling-ev-of-2025",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "jsw-mg-motor-india-launches-the-all-new-hector",
+      "url": "https://www.mgmotor.co.in/media-center/newsroom/jsw-mg-motor-india-launches-the-all-new-hector",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "downloads",
+      "url": "https://www.mgmotor.co.in/media-center/downloads",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector",
+      "url": "https://www.mgmotor.co.in/mghector",
+      "status": 301,
+      "time": 55,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mg-global-footprint",
+      "url": "https://www.mgmotor.co.in/mg-global-footprint",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-majestor-biggest-suv-india",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india",
+      "status": 200,
+      "time": 101,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "pre-reserve",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india/pre-reserve",
+      "status": 200,
+      "time": 96,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india/digital-kmi",
+      "status": 200,
+      "time": 92,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector",
+      "status": 200,
+      "time": 99,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "safety",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/safety",
+      "status": 301,
+      "time": 65,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "thank-you",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/thank-you",
+      "status": 301,
+      "time": 65,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/specifications",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/digital-kmi",
+      "status": 200,
+      "time": 82,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-aff",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/digital-aff",
+      "status": 301,
+      "time": 61,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "test-drive",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/test-drive",
+      "status": 200,
+      "time": 67,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emanual",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector/emanual",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mggloster",
+      "url": "https://www.mgmotor.co.in/vehicles/mggloster",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mggloster/digital-kmi",
+      "status": 200,
+      "time": 58,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mggloster/specifications",
+      "status": 200,
+      "time": 86,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgzsev-electric-car-in-india",
+      "url": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india",
+      "status": 200,
+      "time": 102,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-e-shield-services",
+      "url": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india/mg-e-shield-services",
+      "status": 200,
+      "time": 90,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india/digital-kmi",
+      "status": 200,
+      "time": 85,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india/specifications",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "test-drive",
+      "url": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india/test-drive",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector-plus-6-seater",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-plus-6-seater",
+      "status": 302,
+      "time": 54,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-plus-6-seater/specifications",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector-campaign",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-campaign",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector-plus-7-seater",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-plus-7-seater",
+      "status": 302,
+      "time": 56,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-plus-7-seater/specifications",
+      "status": 200,
+      "time": 64,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgastor",
+      "url": "https://www.mgmotor.co.in/vehicles/mgastor",
+      "status": 200,
+      "time": 102,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mgastor/digital-kmi",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/mgastor/specifications",
+      "status": 200,
+      "time": 87,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emanual",
+      "url": "https://www.mgmotor.co.in/vehicles/mgastor/emanual",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "thank-you",
+      "url": "https://www.mgmotor.co.in/vehicles/thank-you",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "comet-ev-electric-car-in-india",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
+      "status": 200,
+      "time": 84,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "book-a-test-drive",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india/book-a-test-drive",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india/digital-kmi",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "service",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india/service",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india/specifications",
+      "status": 200,
+      "time": 60,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emanual",
+      "url": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india/emanual",
+      "status": 200,
+      "time": 65,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mghector-black-storm",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-black-storm",
+      "status": 302,
+      "time": 63,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mggloster-storm-series",
+      "url": "https://www.mgmotor.co.in/vehicles/mggloster-storm-series",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-ebooking",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-ebooking",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "windsor-ev-electric-car-in-india",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "status": 200,
+      "time": 89,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/digital-kmi",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "specifications",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/specifications",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "baas-faq",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/baas-faq",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "terms-and-condition",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/terms-and-condition",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "ebooking",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/ebooking",
+      "status": 301,
+      "time": 59,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "service",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/service",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emanual",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/emanual",
+      "status": 200,
+      "time": 65,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "kmi-pilot",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india/kmi-pilot",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-windsor-ev-digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-windsor-ev-digital-kmi",
+      "status": 301,
+      "time": 55,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mghector-snowstorm",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-snowstorm",
+      "status": 302,
+      "time": 55,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mgastor-blackstorm",
+      "url": "https://www.mgmotor.co.in/vehicles/mgastor-blackstorm",
+      "status": 301,
+      "time": 55,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mg-comet-ev-blackstorm",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-comet-ev-blackstorm",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "windsor-ev-pro",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-pro",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "digital-kmi",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-pro/digital-kmi",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mggloster-black-storm",
+      "url": "https://www.mgmotor.co.in/vehicles/mggloster-black-storm",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "windsor-ev-inspire",
+      "url": "https://www.mgmotor.co.in/vehicles/windsor-ev-inspire",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-hector",
+      "url": "https://www.mgmotor.co.in/vehicles/mg-hector",
+      "status": 301,
+      "time": 65,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mghector-new",
+      "url": "https://www.mgmotor.co.in/vehicles/mghector-new",
+      "status": 302,
+      "time": 62,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "car-dealers",
+      "url": "https://www.mgmotor.co.in/tools/car-dealers",
+      "status": 200,
+      "time": 67,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "brochures",
+      "url": "https://www.mgmotor.co.in/tools/brochures",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emi-calculator",
+      "url": "https://www.mgmotor.co.in/tools/emi-calculator",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "cancel-ebooking",
+      "url": "https://www.mgmotor.co.in/tools/cancel-ebooking",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "service-booking",
+      "url": "https://www.mgmotor.co.in/tools/service-booking",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "complete-your-booking",
+      "url": "https://www.mgmotor.co.in/tools/complete-your-booking",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "my-mg-shield",
+      "url": "https://www.mgmotor.co.in/tools/my-mg-shield",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "pre-reserve-mg-astor",
+      "url": "https://www.mgmotor.co.in/tools/pre-reserve-mg-astor",
+      "status": 301,
+      "time": 48,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "thank-you",
+      "url": "https://www.mgmotor.co.in/tools/thank-you",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "charger-locator",
+      "url": "https://www.mgmotor.co.in/tools/charger-locator",
+      "status": 200,
+      "time": 63,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "test-drive",
+      "url": "https://www.mgmotor.co.in/tools/test-drive",
+      "status": 200,
+      "time": 64,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "trip-planner",
+      "url": "https://www.mgmotor.co.in/tools/trip-planner",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "corporate-sales",
+      "url": "https://www.mgmotor.co.in/tools/corporate-sales",
+      "status": 200,
+      "time": 83,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "ev-calculator",
+      "url": "https://www.mgmotor.co.in/tools/ev-calculator",
+      "status": 200,
+      "time": 79,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "booking-status",
+      "url": "https://www.mgmotor.co.in/tools/booking-status",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-shield",
+      "url": "https://www.mgmotor.co.in/tools/mg-shield",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "car-comparison",
+      "url": "https://www.mgmotor.co.in/tools/car-comparison",
+      "status": 200,
+      "time": 69,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "request-callback-gst-benefit",
+      "url": "https://www.mgmotor.co.in/tools/request-callback-gst-benefit",
+      "status": 200,
+      "time": 81,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mgcci",
+      "url": "https://www.mgmotor.co.in/mgcci",
+      "status": 301,
+      "time": 61,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "dealer-service-locator",
+      "url": "https://www.mgmotor.co.in/dealer-service-locator",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "mg-reassure",
+      "url": "https://www.mgmotor.co.in/mg-reassure",
+      "status": 301,
+      "time": 62,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "drive-her-back-2",
+      "url": "https://www.mgmotor.co.in/drive-her-back-2",
+      "status": 301,
+      "time": 56,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mg-referral-program",
+      "url": "https://www.mgmotor.co.in/mg-referral-program",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "ehs-policy",
+      "url": "https://www.mgmotor.co.in/ehs-policy",
+      "status": 200,
+      "time": 78,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "know-your-mg",
+      "url": "https://www.mgmotor.co.in/know-your-mg",
+      "status": 301,
+      "time": 62,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "drive-her-back-3",
+      "url": "https://www.mgmotor.co.in/drive-her-back-3",
+      "status": 301,
+      "time": 62,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "service",
+      "url": "https://www.mgmotor.co.in/service",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "astor-my-mg-shield",
+      "url": "https://www.mgmotor.co.in/service/astor-my-mg-shield",
+      "status": 200,
+      "time": 77,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "contact-us",
+      "url": "https://www.mgmotor.co.in/contact-us",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "privacy",
+      "url": "https://www.mgmotor.co.in/privacy",
+      "status": 200,
+      "time": 80,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "whatsapp",
+      "url": "https://www.mgmotor.co.in/consent/whatsapp",
+      "status": 200,
+      "time": 76,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "sms",
+      "url": "https://www.mgmotor.co.in/consent/sms",
+      "status": 200,
+      "time": 71,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "delete-user-profile",
+      "url": "https://www.mgmotor.co.in/delete-user-profile",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "end-user-license-and-service-agreement",
+      "url": "https://www.mgmotor.co.in/end-user-license-and-service-agreement",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "original-spare-parts-accessories",
+      "url": "https://www.mgmotor.co.in/original-spare-parts-accessories",
+      "status": 200,
+      "time": 73,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "esg",
+      "url": "https://www.mgmotor.co.in/esg",
+      "status": 301,
+      "time": 57,
+      "category": "Redirected"
+    },
+    {
+      "pageName": "mg-hector-trip-to-london-terms",
+      "url": "https://www.mgmotor.co.in/mg-hector-trip-to-london-terms",
+      "status": 200,
+      "time": 74,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "emanual-download",
+      "url": "https://www.mgmotor.co.in/emanual-download",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "best-electric-cars-in-india",
+      "url": "https://www.mgmotor.co.in/best-electric-cars-in-india",
+      "status": 200,
+      "time": 75,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "creator-referral",
+      "url": "https://www.mgmotor.co.in/creator-referral",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "drive-her-back-7",
+      "url": "https://www.mgmotor.co.in/drive-her-back-7",
+      "status": 200,
+      "time": 72,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "pre-reserve-terms-and-conditions",
+      "url": "https://www.mgmotor.co.in/pre-reserve-terms-and-conditions",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "windsor-ev-number-1-savings",
+      "url": "https://www.mgmotor.co.in/windsor-ev-number-1-savings",
+      "status": 200,
+      "time": 70,
+      "category": "Healthy"
+    },
+    {
+      "pageName": "android-auto",
+      "url": "https://www.mgmotor.co.in/android-auto",
+      "status": 200,
+      "time": 66,
+      "category": "Healthy"
+    }
+  ],
+  "summary": {
+    "total": 408,
+    "healthy": 383,
+    "redirected": 25,
+    "broken": 0,
+    "avgTime": 84.59313725490196
+  }
+}
